@@ -1,0 +1,60 @@
+cff-version: 1.2.0
+title: >-
+  Replication package: Remittances and Digital Financial Inclusion in
+  Kyrgyzstan — Micro-Level Evidence from the Global Findex 2025
+message: >-
+  If you use this software or the associated working paper, please cite them
+  as below.
+type: software
+authors:
+  - given-names: Bektur
+    family-names: Shakirov
+    email: shakirovbektur12@gmail.com
+    city: Bishkek
+    country: KG
+abstract: >-
+  Replication code for a study of the association between remittance receipt
+  and digital financial inclusion in the Kyrgyz Republic, using the Global
+  Findex 2021 and 2024 microdata. Reproduces all six tables and both figures
+  of the working paper. Estimation is by survey-weighted logistic regression
+  with heteroskedasticity-robust standard errors, reporting odds ratios and
+  average marginal effects. Hypotheses, variable definitions, the control set,
+  heterogeneity splits and robustness checks were pre-registered before
+  estimation. The microdata are not redistributed here and must be obtained
+  from the World Bank Microdata Library.
+keywords:
+  - remittances
+  - financial inclusion
+  - digital payments
+  - Kyrgyz Republic
+  - Global Findex
+  - replication
+license: MIT
+version: 1.0.0
+date-released: '2026-08-01'
+references:
+  - type: article
+    title: >-
+      Remittances and Digital Financial Inclusion in Kyrgyzstan: Micro-Level
+      Evidence from the Global Findex 2025
+    authors:
+      - given-names: Bektur
+        family-names: Shakirov
+    year: 2026
+    notes: Working paper.
+  - type: data
+    title: >-
+      Global Findex Database 2021: Kyrgyz Republic microdata
+      (KGZ_2021_FINDEX_v02_M)
+    authors:
+      - name: World Bank
+    year: 2022
+    doi: 10.48529/er02-p806
+  - type: data
+    title: >-
+      Global Findex Database 2025: Kyrgyz Republic microdata
+      (KGZ_2024_FINDEX_v02_M)
+    authors:
+      - name: World Bank
+    year: 2025
+    doi: 10.48529/ng8v-da51

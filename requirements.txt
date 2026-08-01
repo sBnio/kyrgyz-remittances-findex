@@ -1,0 +1,15 @@
+# Replication environment.
+# Install with:  pip install -r requirements.txt
+#
+# Minimum versions are those the analysis was developed and verified against.
+# Later versions within the same major release should reproduce identical
+# results; if you find otherwise, please open an issue.
+
+pandas>=2.0
+numpy>=1.24
+statsmodels>=0.14
+matplotlib>=3.7
+
+# Required by pandas.read_stata for the 2021 wave. Bundled with pandas in
+# recent releases; listed explicitly for clarity.
+pyreadstat>=1.2
