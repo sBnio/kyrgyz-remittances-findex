@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/1319363637.svg)](https://doi.org/10.5281/zenodo.21743261)
+
 # Remittances and Digital Financial Inclusion in Kyrgyzstan
 
 Replication package for the working paper *Remittances and Digital Financial
